@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# TinyCode runtime data
+#.tinycode/
+#.tasks/
+#.worktrees/
+#.transcripts/
+#.team/
+
+# MCP config (may contain secrets)
+mcp.json
+
+# Project instructions (user-specific)
+TINYCODE.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
